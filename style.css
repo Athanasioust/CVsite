@@ -598,6 +598,20 @@ body { counter-reset: section; }
   margin-left: 0.35rem;
 }
 
+/* featured (live, shipped) project spans the full grid row */
+.project-card.featured {
+  grid-column: 1 / -1;
+  border-left: 3px solid var(--rust);
+}
+.project-card .project-role {
+  font-family: var(--font-mono);
+  font-size: 0.72rem;
+  color: var(--rust-link);
+  text-transform: uppercase;
+  letter-spacing: 0.06em;
+  margin-bottom: var(--sp-2);
+}
+
 .project-card p {
   font-size: var(--fs-caption);
   color: var(--text-2);
