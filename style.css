@@ -1,14 +1,14 @@
 /* =================================================================
-   Stelios Athanasiou — Portfolio
+   Stelios Athanasiou - Portfolio
    Theme: DARK INDUSTRIAL / BRUTALIST
-   Abandoned factory district — exposed steel, concrete, oxidized
+   Abandoned factory district - exposed steel, concrete, oxidized
    pipes, dim utility lighting. Professional CV first, atmosphere second.
 
    Fonts (loaded in <head>):
-     Bebas Neue   — monumental display (hero name, section titles)
-     Oswald       — condensed sub-headings, nav, buttons, labels
-     Inter        — body copy
-     JetBrains Mono — stencilled numbers / zone markers / dates / tags
+     Bebas Neue   - monumental display (hero name, section titles)
+     Oswald       - condensed sub-headings, nav, buttons, labels
+     Inter        - body copy
+     JetBrains Mono - stencilled numbers / zone markers / dates / tags
    ================================================================= */
 
 /* =================================================================
@@ -92,7 +92,7 @@ body {
   overflow-x: hidden;
 }
 
-/* Barely-perceptible film grain — fixed, non-interactive, lightweight SVG */
+/* Barely-perceptible film grain - fixed, non-interactive, lightweight SVG */
 body::before {
   content: '';
   position: fixed;
@@ -585,7 +585,7 @@ body { counter-reset: section; }
   transition: color var(--ease);
 }
 
-/* tiny "spec marking" — second (and last) hazard detail */
+/* tiny "spec marking" - second (and last) hazard detail */
 .version {
   font-family: var(--font-mono);
   font-size: 0.68rem;
@@ -735,7 +735,7 @@ body { counter-reset: section; }
 .contact-link:hover svg { color: var(--rust-link); }
 
 /* =================================================================
-   16. Footer — faint metal-grating diagonal texture
+   16. Footer - faint metal-grating diagonal texture
    ================================================================= */
 footer {
   position: relative;
@@ -815,7 +815,7 @@ footer p {
 }
 
 /* =================================================================
-   19. Print — clean light CV / PDF export
+   19. Print - clean light CV / PDF export
    (hide textures, nav, animation; black text on white)
    ================================================================= */
 @media print {
@@ -903,7 +903,7 @@ footer p {
 
   /* Surface the real URL behind "View on GitHub" in print/PDF */
   .project-link::after {
-    content: " — " attr(href);
+    content: " - " attr(href);
     font-size: 8pt;
     color: #666;
     word-break: break-all;
