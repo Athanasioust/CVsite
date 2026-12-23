@@ -89,48 +89,306 @@
   </section>
 
   <!-- Projects -->
-  <section id="projects" class="section animate">
-    <div class="container">
+  <section id="projects" class="section">
+    <div class="container container-wide">
       <h2 class="section-title">Projects</h2>
+      <div class="bays">
+
+        <article class="bay bay-tall animate" id="p-tipaki">
+          <div class="stage stage-phone" data-stage aria-label="Tipaki preview" role="group">
+            <div class="stage-plate">
+              <div class="stage-screen">
+                <img class="stage-img" src="media/tipaki-tip.webp" alt="Choosing a tip amount on a worker page, then the thank-you screen" loading="lazy" decoding="async">
+                <video class="stage-video" muted loop playsinline preload="none" aria-label="Choosing a tip amount on a worker page, then the thank-you screen" hidden></video>
+              </div>
+              <div class="stage-controls">
+                <button type="button" class="stage-btn" data-act="play" aria-label="Pause video" hidden></button>
+                <button type="button" class="stage-btn" data-act="zoom" aria-label="Enlarge preview"></button>
+              </div>
+            </div>
+            <div class="thumbs">
+              <button type="button" class="thumb" data-type="video" data-src="media/tipaki-tip.mp4" data-poster="media/tipaki-tip.webp" data-alt="Choosing a tip amount on a worker page, then the thank-you screen" aria-pressed="true">
+                <img src="media/tipaki-tip.webp" alt="" loading="lazy" decoding="async"><span>Leaving a tip</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/tipaki-dashboard.mp4" data-poster="media/tipaki-dashboard.webp" data-alt="Scrolling the worker dashboard with balance, weekly total and ratings" aria-pressed="false">
+                <img src="media/tipaki-dashboard.webp" alt="" loading="lazy" decoding="async"><span>Dashboard</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/tipaki-reviews.webp" data-poster="media/tipaki-reviews.webp" data-alt="List of customer reviews in the worker dashboard" aria-pressed="false">
+                <img src="media/tipaki-reviews.webp" alt="" loading="lazy" decoding="async"><span>Reviews</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/tipaki-qr.webp" data-poster="media/tipaki-qr.webp" data-alt="Personal QR code page with share and print options" aria-pressed="false">
+                <img src="media/tipaki-qr.webp" alt="" loading="lazy" decoding="async"><span>QR code</span>
+              </button>
+            </div>
+          </div>
+          <div class="bay-body">
+            <h3>Tipaki <span class="version">LIVE</span></h3>
+            <p class="project-role">Lead &amp; Solo Developer</p>
+            <p class="bay-lead">Cashless tipping for hospitality and service workers. The customer scans a personal QR code and tips by card, Apple Pay or Google Pay. There is no app to install and no account to create.</p>
+            <ul class="bay-points">
+              <li>Public tip page with preset and custom amounts, and an option to cover the fees</li>
+              <li>Worker dashboard with live balance, withdrawals and customer ratings</li>
+              <li>Printable QR cards and links that also work on NFC tags</li>
+              <li>Designed, built and launched to production as sole developer</li>
+            </ul>
+            <div class="project-tags"><span class="tag">Next.js</span><span class="tag">TypeScript</span><span class="tag">Stripe</span><span class="tag">Supabase</span><span class="tag">Vercel</span></div>
+            <div class="project-links">
+              <a href="https://tipakiapp.com" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6M15 3h6v6M10 14L21 3"/></svg>
+                Visit tipakiapp.com
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bay bay-wide animate" id="p-sanctum">
+          <div class="stage stage-window" data-stage aria-label="Sanctum preview" role="group">
+            <div class="stage-plate">
+              <div class="stage-screen">
+                <img class="stage-img" src="media/sanctum-atlas.webp" alt="Zooming into a world map with towns, dungeons and quest markers" loading="lazy" decoding="async">
+                <video class="stage-video" muted loop playsinline preload="none" aria-label="Zooming into a world map with towns, dungeons and quest markers" hidden></video>
+              </div>
+              <div class="stage-controls">
+                <button type="button" class="stage-btn" data-act="play" aria-label="Pause video" hidden></button>
+                <button type="button" class="stage-btn" data-act="zoom" aria-label="Enlarge preview"></button>
+              </div>
+            </div>
+            <div class="thumbs">
+              <button type="button" class="thumb" data-type="video" data-src="media/sanctum-atlas.mp4" data-poster="media/sanctum-atlas.webp" data-alt="Zooming into a world map with towns, dungeons and quest markers" aria-pressed="true">
+                <img src="media/sanctum-atlas.webp" alt="" loading="lazy" decoding="async"><span>World atlas</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/sanctum-combat.mp4" data-poster="media/sanctum-combat.webp" data-alt="Dealing damage to a boss in the combat tracker" aria-pressed="false">
+                <img src="media/sanctum-combat.webp" alt="" loading="lazy" decoding="async"><span>Combat</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/sanctum-battlemap.mp4" data-poster="media/sanctum-battlemap.webp" data-alt="Hiding parts of a battle map with fog of war" aria-pressed="false">
+                <img src="media/sanctum-battlemap.webp" alt="" loading="lazy" decoding="async"><span>Battle map</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/sanctum-generators.mp4" data-poster="media/sanctum-generators.webp" data-alt="Rolling a new random NPC" aria-pressed="false">
+                <img src="media/sanctum-generators.webp" alt="" loading="lazy" decoding="async"><span>Generators</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/sanctum-levelup.mp4" data-poster="media/sanctum-levelup.webp" data-alt="Levelling up a cleric from level 5 to 6" aria-pressed="false">
+                <img src="media/sanctum-levelup.webp" alt="" loading="lazy" decoding="async"><span>Level up</span>
+              </button>
+            </div>
+          </div>
+          <div class="bay-body">
+            <h3>Sanctum</h3>
+            <p class="project-role">Solo project</p>
+            <p class="bay-lead">A local-first D&amp;D 5e campaign manager for Dungeon Masters. The whole campaign lives in one SQLite file on your own machine, with no cloud and no account.</p>
+            <ul class="bay-points">
+              <li>Combat tracker with initiative, conditions, legendary and lair actions</li>
+              <li>Battle maps with tokens, fog of war and a separate player view</li>
+              <li>Full character sheets with guided level-up, plus 140+ SRD monsters to import</li>
+              <li>World atlas, mind maps, generators and custom calendars</li>
+            </ul>
+            <div class="project-tags"><span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">SQLite</span><span class="tag">Drizzle ORM</span><span class="tag">Electron</span></div>
+            <div class="project-links">
+              <a href="https://athanasioust.itch.io/sanctum" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Get it on itch.io
+              </a>
+              <a href="https://github.com/Athanasioust/Sanctum" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bay bay-tall animate" id="p-bragboard">
+          <div class="stage stage-phone" data-stage aria-label="Bragboard preview" role="group">
+            <div class="stage-plate">
+              <div class="stage-screen">
+                <img class="stage-img" src="media/bragboard-tour.webp" alt="Opening the leaderboard, rating trends and a player profile" loading="lazy" decoding="async">
+                <video class="stage-video" muted loop playsinline preload="none" aria-label="Opening the leaderboard, rating trends and a player profile" hidden></video>
+              </div>
+              <div class="stage-controls">
+                <button type="button" class="stage-btn" data-act="play" aria-label="Pause video" hidden></button>
+                <button type="button" class="stage-btn" data-act="zoom" aria-label="Enlarge preview"></button>
+              </div>
+            </div>
+              <button type="button" class="stage-live" data-live="demos/bragboard/index.html"><svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>Try the live demo</button>
+            <div class="thumbs">
+              <button type="button" class="thumb" data-type="video" data-src="media/bragboard-tour.mp4" data-poster="media/bragboard-tour.webp" data-alt="Opening the leaderboard, rating trends and a player profile" aria-pressed="true">
+                <img src="media/bragboard-tour.webp" alt="" loading="lazy" decoding="async"><span>Tour</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/bragboard-home.webp" data-poster="media/bragboard-home.webp" data-alt="Home screen with the current leader and recent games" aria-pressed="false">
+                <img src="media/bragboard-home.webp" alt="" loading="lazy" decoding="async"><span>Home</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/bragboard-achievements.webp" data-poster="media/bragboard-achievements.webp" data-alt="List of achievements with rarity" aria-pressed="false">
+                <img src="media/bragboard-achievements.webp" alt="" loading="lazy" decoding="async"><span>Achievements</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/bragboard-wrapped.webp" data-poster="media/bragboard-wrapped.webp" data-alt="Opening card of the yearly Wrapped" aria-pressed="false">
+                <img src="media/bragboard-wrapped.webp" alt="" loading="lazy" decoding="async"><span>Wrapped</span>
+              </button>
+            </div>
+          </div>
+          <div class="bay-body">
+            <h3>Bragboard</h3>
+            <p class="project-role">Solo project</p>
+            <p class="bay-lead">A board game scoreboard for a group of friends. Log a game in about ten seconds, then argue about the stats.</p>
+            <ul class="bay-points">
+              <li>Elo ratings, win streaks and head-to-head records, computed from the full history</li>
+              <li>67 achievements and a yearly Wrapped</li>
+              <li>Custom scoring for games such as Root, Catan, Clank! and Four Souls</li>
+              <li>Installs on Android and iPhone, and works offline for viewing</li>
+            </ul>
+            <div class="project-tags"><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Vite</span><span class="tag">Tailwind CSS</span><span class="tag">Supabase</span><span class="tag">PWA</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Athanasioust/bragboard" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bay bay-wide animate" id="p-jinglehell">
+          <div class="stage stage-window" data-stage aria-label="Jingle Hell preview" role="group">
+            <div class="stage-plate">
+              <div class="stage-screen">
+                <img class="stage-img" src="media/jingle-fight.webp" alt="Gameplay: throwing snowballs at waves of elves" loading="lazy" decoding="async">
+                <video class="stage-video" muted loop playsinline preload="none" aria-label="Gameplay: throwing snowballs at waves of elves" hidden></video>
+              </div>
+              <div class="stage-controls">
+                <button type="button" class="stage-btn" data-act="play" aria-label="Pause video" hidden></button>
+                <button type="button" class="stage-btn" data-act="zoom" aria-label="Enlarge preview"></button>
+              </div>
+            </div>
+            <div class="thumbs">
+              <button type="button" class="thumb" data-type="video" data-src="media/jingle-fight.mp4" data-poster="media/jingle-fight.webp" data-alt="Gameplay: throwing snowballs at waves of elves" aria-pressed="true">
+                <img src="media/jingle-fight.webp" alt="" loading="lazy" decoding="async"><span>Horde</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/jingle-gatling.mp4" data-poster="media/jingle-gatling.webp" data-alt="Gameplay: firing the Candy Cane Gatling" aria-pressed="false">
+                <img src="media/jingle-gatling.webp" alt="" loading="lazy" decoding="async"><span>Gatling</span>
+              </button>
+              <button type="button" class="thumb" data-type="video" data-src="media/jingle-boss.mp4" data-poster="media/jingle-boss.webp" data-alt="Gameplay: fighting the boss, Mad Rudolph" aria-pressed="false">
+                <img src="media/jingle-boss.webp" alt="" loading="lazy" decoding="async"><span>Boss</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/jingle-cards.webp" data-poster="media/jingle-cards.webp" data-alt="Level-up screen with three upgrade cards" aria-pressed="false">
+                <img src="media/jingle-cards.webp" alt="" loading="lazy" decoding="async"><span>Cards</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/jingle-menu.webp" data-poster="media/jingle-menu.webp" data-alt="Main menu of Jingle Hell" aria-pressed="false">
+                <img src="media/jingle-menu.webp" alt="" loading="lazy" decoding="async"><span>Menu</span>
+              </button>
+            </div>
+          </div>
+          <div class="bay-body">
+            <h3>Jingle Hell <span class="version">2ND PLACE</span></h3>
+            <p class="project-role">Code &amp; design, team Mousmoulo</p>
+            <p class="bay-lead">A first-person horde shooter made in 30 hours for the Winter Game Jam 2026, theme &ldquo;Snowball Effect&rdquo;. You are Santa&rsquo;s last loyal elf, holding his factory with snowballs. It took 2nd place.</p>
+            <ul class="bay-points">
+              <li>Five waves, then an endless mode that keeps getting harder</li>
+              <li>Level-up cards, a candy shop and weapons such as the Candy Cane Gatling</li>
+              <li>A boss fight against Mad Rudolph</li>
+              <li>Tuned to run in the browser on old laptops</li>
+            </ul>
+            <div class="project-tags"><span class="tag">Godot</span><span class="tag">GDScript</span><span class="tag">WebGL</span><span class="tag">Game jam</span></div>
+            <div class="project-links">
+              <a href="https://athanasioust.itch.io/jinglehell" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                Play in the browser
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bay bay-tall animate" id="p-pokercalc">
+          <div class="stage stage-phone" data-stage aria-label="PokerCalc preview" role="group">
+            <div class="stage-plate">
+              <div class="stage-screen">
+                <img class="stage-img" src="media/pokercalc.webp" alt="Tour of the calculator, equity, ranges and strategy guide" loading="lazy" decoding="async">
+                <video class="stage-video" muted loop playsinline preload="none" aria-label="Tour of the calculator, equity, ranges and strategy guide" hidden></video>
+              </div>
+              <div class="stage-controls">
+                <button type="button" class="stage-btn" data-act="play" aria-label="Pause video" hidden></button>
+                <button type="button" class="stage-btn" data-act="zoom" aria-label="Enlarge preview"></button>
+              </div>
+            </div>
+            <div class="thumbs">
+              <button type="button" class="thumb" data-type="video" data-src="media/pokercalc.mp4" data-poster="media/pokercalc.webp" data-alt="Tour of the calculator, equity, ranges and strategy guide" aria-pressed="true">
+                <img src="media/pokercalc.webp" alt="" loading="lazy" decoding="async"><span>Tour</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/poker-pot-odds.webp" data-poster="media/poker-pot-odds.webp" data-alt="Pot odds screen recommending a call" aria-pressed="false">
+                <img src="media/poker-pot-odds.webp" alt="" loading="lazy" decoding="async"><span>Pot odds</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/poker-range-equity.webp" data-poster="media/poker-range-equity.webp" data-alt="Equity against a full opponent range" aria-pressed="false">
+                <img src="media/poker-range-equity.webp" alt="" loading="lazy" decoding="async"><span>Ranges</span>
+              </button>
+              <button type="button" class="thumb" data-type="image" data-src="media/poker-strategy-guide.webp" data-poster="media/poker-strategy-guide.webp" data-alt="Preflop strategy guide with hand tiers" aria-pressed="false">
+                <img src="media/poker-strategy-guide.webp" alt="" loading="lazy" decoding="async"><span>Guide</span>
+              </button>
+            </div>
+          </div>
+          <div class="bay-body">
+            <h3>PokerCalc</h3>
+            <p class="project-role">Solo project</p>
+            <p class="bay-lead">A live poker odds calculator for Android, for Texas Hold&rsquo;em and Omaha. Two taps per card, and the numbers update as you go.</p>
+            <ul class="bay-points">
+              <li>Draw detection with outs, exact odds and the rule of 2 and 4</li>
+              <li>Pot odds with a clear call or fold verdict</li>
+              <li>Equity against exact hands or a full range, with up to 3 opponents</li>
+              <li>Preflop guide, opening ranges and session profit tracking</li>
+            </ul>
+            <div class="project-tags"><span class="tag">React Native</span><span class="tag">TypeScript</span><span class="tag">Expo</span><span class="tag">Android</span></div>
+            <div class="project-links">
+              <a href="https://play.google.com/store/apps/details?id=com.pokercalc.app" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>
+                View on Play Store
+              </a>
+              <a href="https://github.com/Athanasioust/PokerCalc" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+        <article class="bay bay-wide animate" id="p-attendance">
+          <div class="stage stage-data" role="group" aria-label="Facial recognition results">
+            <div class="stage-plate data-plate">
+              <p class="data-figure"><output id="fr-matched" for="fr-threshold">73</output><span> of 75 enrolled students matched in at least one lecture</span></p>
+              <div class="dots" id="fr-dots" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div>
+              <label class="data-label" for="fr-threshold">Match threshold (cosine similarity) <output id="fr-value" for="fr-threshold">0.40</output></label>
+              <input type="range" id="fr-threshold" min="0" max="2" step="1" value="1" aria-valuetext="0.40">
+              <div class="data-ends"><span>0.35 catches more</span><span>0.45 stricter</span></div>
+              <p class="data-note"><span id="fr-marks">683</span> attendance marks across 25 lectures. Coverage, not verified accuracy.</p>
+            </div>
+            <dl class="data-stats">
+              <div><dt>Faces detected</dt><dd>2,138</dd></div>
+              <div><dt>Classroom photos</dt><dd>50</dd></div>
+              <div><dt>Full run, v1 to v2</dt><dd>365 s &rarr; 51 s</dd></div>
+            </dl>
+          </div>
+          <div class="bay-body">
+            <h3>Facial Recognition Attendance <span class="version">v2.0</span></h3>
+            <p class="project-role">Diploma thesis with Prof. Yannis Tzitzikas</p>
+            <p class="bay-lead">Takes attendance from classroom photos. Every face is detected with RetinaFace, turned into a 512-d ArcFace embedding and matched to the closest enrolled student.</p>
+            <ul class="bay-points">
+              <li>One averaged template per student, matched by cosine similarity</li>
+              <li>GPU accelerated, with automatic CPU fallback</li>
+              <li>Desktop GUI and a headless evaluator for tuning the threshold</li>
+              <li>Drag the slider to see the measured results. No student photos are shown, for privacy</li>
+            </ul>
+            <div class="project-tags"><span class="tag">Python</span><span class="tag">InsightFace</span><span class="tag">ArcFace</span><span class="tag">ONNX</span><span class="tag">CUDA</span></div>
+            <div class="project-links">
+              <a href="https://github.com/Athanasioust/Facial-Recognition-Attendance-System-for-HY252" target="_blank" rel="noopener" class="project-link">
+                <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
+                View on GitHub
+              </a>
+            </div>
+          </div>
+        </article>
+
+      </div>
+
+      <h3 class="more-title">More projects</h3>
       <div class="projects-grid">
 
         <div class="project-card animate">
           <div class="project-body">
             <div class="project-header">
-              <h3>Tipaki <span class="version">LIVE</span></h3>
-              <p class="project-role">Lead &amp; Solo Developer</p>
-              <div class="project-tags">
-                <span class="tag">Next.js</span><span class="tag">Stripe</span><span class="tag">Vercel</span>
-              </div>
-            </div>
-            <p>Cashless tipping platform for hospitality and service workers. Each worker gets a personal QR code; customers scan it and tip by card, Apple Pay, or Google Pay without installing an app. Includes worker profiles, an in-app balance with withdrawals, and customer ratings. Designed, built, and launched to production end to end as lead and sole developer, now live at tipakiapp.com.</p>
-          </div>
-          <a href="https://tipakiapp.com" target="_blank" rel="noopener" class="project-link">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true" focusable="false"><path d="M18 13v6a2 2 0 01-2 2H5a2 2 0 01-2-2V8a2 2 0 012-2h6"/><polyline points="15 3 21 3 21 9"/><line x1="10" y1="14" x2="21" y2="3"/></svg>
-            Visit tipakiapp.com
-          </a>
-        </div>
-
-        <div class="project-card animate">
-          <div class="project-body">
-            <div class="project-header">
-              <h3>Facial Recognition Attendance System <span class="version">v2.0</span></h3>
-              <div class="project-tags">
-                <span class="tag">Python</span><span class="tag">InsightFace</span><span class="tag">ArcFace</span><span class="tag">CUDA</span><span class="tag">Thesis</span>
-              </div>
-            </div>
-            <p>Automatic classroom attendance via RetinaFace detection and ArcFace 512-d embeddings, GPU/CUDA accelerated with CPU fallback. Vectorized cosine similarity, EXIF-rotation handling, headless batch evaluation. Diploma thesis with Prof. Yannis Tzitzikas.</p>
-          </div>
-          <a href="https://github.com/Athanasioust/Facial-Recognition-Attendance-System-for-HY252" target="_blank" rel="noopener" class="project-link">
-            <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-            View on GitHub
-          </a>
-        </div>
-
-        <div class="project-card animate">
-          <div class="project-body">
-            <div class="project-header">
-              <h3>ASL Recognition: PyTorch vs TensorFlow</h3>
+              <h4>ASL Recognition: PyTorch vs TensorFlow</h4>
               <div class="project-tags">
                 <span class="tag">Python</span><span class="tag">PyTorch</span><span class="tag">TensorFlow</span><span class="tag">CUDA</span><span class="tag">MediaPipe</span>
               </div>
@@ -146,51 +404,7 @@
         <div class="project-card animate">
           <div class="project-body">
             <div class="project-header">
-              <h3>PokerCalc</h3>
-              <div class="project-tags">
-                <span class="tag">React Native</span><span class="tag">TypeScript</span><span class="tag">Expo</span><span class="tag">Android</span>
-              </div>
-            </div>
-            <p>Live poker odds calculator for Android (Texas Hold'em &amp; Omaha). 2-tap card input, draw detection with outs, pot odds evaluation, multi-way equity against up to 3 opponents, and session profit/loss tracking.</p>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Athanasioust/PokerCalc" target="_blank" rel="noopener" class="project-link">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-              View on GitHub
-            </a>
-            <a href="https://play.google.com/store/apps/details?id=com.pokercalc.app" target="_blank" rel="noopener" class="project-link">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              View on Play Store
-            </a>
-          </div>
-        </div>
-
-        <div class="project-card animate">
-          <div class="project-body">
-            <div class="project-header">
-              <h3>Sanctum: D&amp;D 5e Campaign Manager</h3>
-              <div class="project-tags">
-                <span class="tag">Next.js</span><span class="tag">React</span><span class="tag">TypeScript</span><span class="tag">Tailwind CSS</span><span class="tag">SQLite</span><span class="tag">Drizzle ORM</span>
-              </div>
-            </div>
-            <p>Local-first D&amp;D 5e campaign manager for Dungeon Masters. Full 5e character sheets, a bestiary with one-click import of 140+ SRD monsters, an initiative &amp; condition combat tracker, and world-building tools (nested locations, tactical grids, timelines, custom calendars). Everything lives in a single local SQLite database with automatic daily backups. No cloud, no account.</p>
-          </div>
-          <div class="project-links">
-            <a href="https://github.com/Athanasioust/Sanctum" target="_blank" rel="noopener" class="project-link">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" aria-hidden="true" focusable="false"><path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 00-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0020 4.77 5.07 5.07 0 0019.91 1S18.73.65 16 2.48a13.38 13.38 0 00-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 005 4.77a5.44 5.44 0 00-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 009 18.13V22"/></svg>
-              View on GitHub
-            </a>
-            <a href="https://athanasioust.itch.io/sanctum" target="_blank" rel="noopener" class="project-link">
-              <svg width="14" height="14" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linejoin="round" aria-hidden="true" focusable="false"><polygon points="5 3 19 12 5 21 5 3"/></svg>
-              View on itch.io
-            </a>
-          </div>
-        </div>
-
-        <div class="project-card animate">
-          <div class="project-body">
-            <div class="project-header">
-              <h3>Syscall Monitor &amp; Network Analyzer</h3>
+              <h4>Syscall Monitor &amp; Network Analyzer</h4>
               <div class="project-tags">
                 <span class="tag">C</span><span class="tag">Linux</span><span class="tag">ptrace</span><span class="tag">pcap</span>
               </div>
@@ -206,7 +420,7 @@
         <div class="project-card animate">
           <div class="project-body">
             <div class="project-header">
-              <h3>Custom Unix Shell</h3>
+              <h4>Custom Unix Shell</h4>
               <div class="project-tags">
                 <span class="tag">C</span><span class="tag">Unix</span>
               </div>
@@ -222,7 +436,7 @@
         <div class="project-card animate">
           <div class="project-body">
             <div class="project-header">
-              <h3>Alpha Language Compiler</h3>
+              <h4>Alpha Language Compiler</h4>
               <div class="project-tags">
                 <span class="tag">C</span><span class="tag">Compilers</span>
               </div>
@@ -238,6 +452,17 @@
       </div>
     </div>
   </section>
+
+  <!-- Preview viewer (opened from a project preview) -->
+  <dialog id="viewer" class="viewer" aria-label="Project preview">
+    <div class="viewer-media"></div>
+    <div class="viewer-bar">
+      <button type="button" class="stage-btn" data-view="prev" aria-label="Previous"></button>
+      <p class="viewer-caption" aria-live="polite"></p>
+      <button type="button" class="stage-btn" data-view="next" aria-label="Next"></button>
+      <button type="button" class="stage-btn" data-view="close" aria-label="Close preview"></button>
+    </div>
+  </dialog>
 
   <!-- Education -->
   <section id="education" class="section animate">
@@ -307,7 +532,15 @@
         <div class="timeline-item animate">
           <div class="timeline-dot"></div>
           <div class="timeline-content">
-            <span class="timeline-date">2025 &ndash; Present</span>
+            <span class="timeline-date">Fall 2026 &ndash; Present</span>
+            <h3>Teaching Assistant | HY252</h3>
+            <p class="timeline-place">CSD, University of Crete &nbsp;&middot;&nbsp; Heraklion, Greece</p>
+          </div>
+        </div>
+        <div class="timeline-item animate">
+          <div class="timeline-dot"></div>
+          <div class="timeline-content">
+            <span class="timeline-date">2025</span>
             <h3>Teaching Assistant | HY225</h3>
             <p class="timeline-place">CSD, University of Crete &nbsp;&middot;&nbsp; Heraklion, Greece</p>
             <ul class="timeline-bullets">
